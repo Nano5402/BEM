@@ -1,0 +1,18 @@
+/* Caja principal del clóset con borde negro, espacio interno y fondo beige */
+.closet{
+    border: 2px solid black;
+    padding: 15px;
+    background-color: beige;
+}
+
+/* Sección de zapatos con espacio arriba y fondo gris claro */
+.closet__shoes{
+    margin-top: 10px;
+    background-color: lightgray;
+}
+
+/* Ítem individual de zapato con texto en negrita y color azul oscuro */
+.closet__shoes-item{
+    font-weight: bold;
+    color: darkblue;
+}
